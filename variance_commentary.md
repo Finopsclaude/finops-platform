@@ -1,10 +1,10 @@
 # Cloud cost commentary: September 2024 (budget is made up)
 
-Headline: Spend was $14.98 against a budget of $14.56, $0.42 (2.9%) over.
+Headline: Spend was $13 against a budget of $12, $0.42 (8.3%) over.
 
 Main drivers:
-- Amazon Elastic Compute Cloud was $0.42 over budget.
-- Azure Kubernetes Service was $-0.42 under budget, partly offsetting it.
+- Amazon Elastic Compute Cloud was $1 over budget.
+- Azure Kubernetes Service was $0.42 under budget, partly offsetting it.
 
 Cause: To be investigated, will update soon enough!
 
