@@ -1,0 +1,6 @@
+ServiceName,Budget
+Amazon Elastic Compute Cloud,12
+Azure Kubernetes Service,2
+Azure DB for MySQL,0.30
+Virtual Machines,0.25
+Storage Accounts,0.01
